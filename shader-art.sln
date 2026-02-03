@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.TextMeshPro.Editor", "Unity.TextMeshPro.Editor.csproj", "{e66d7ada-2e0a-9e9b-89fa-903823f98176}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.TextMeshPro", "Unity.TextMeshPro.csproj", "{746e0bae-cd92-3234-db39-91e7bc116894}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{12ec254d-1eaa-e18b-3eab-336606f8f549}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.TextMeshPro.Editor.Tests", "Unity.TextMeshPro.Editor.Tests.csproj", "{ced59c79-1589-bd78-ca16-5301a77e7669}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Unity.TextMeshPro.Tests", "Unity.TextMeshPro.Tests.csproj", "{df795e2c-07a8-f433-d7b1-7f1c9b5ec148}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{cd0fc6cc-ac48-8b16-474e-71013246b70b}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{e66d7ada-2e0a-9e9b-89fa-903823f98176}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{e66d7ada-2e0a-9e9b-89fa-903823f98176}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{746e0bae-cd92-3234-db39-91e7bc116894}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{746e0bae-cd92-3234-db39-91e7bc116894}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12ec254d-1eaa-e18b-3eab-336606f8f549}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12ec254d-1eaa-e18b-3eab-336606f8f549}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ced59c79-1589-bd78-ca16-5301a77e7669}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ced59c79-1589-bd78-ca16-5301a77e7669}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{df795e2c-07a8-f433-d7b1-7f1c9b5ec148}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{df795e2c-07a8-f433-d7b1-7f1c9b5ec148}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{cd0fc6cc-ac48-8b16-474e-71013246b70b}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{cd0fc6cc-ac48-8b16-474e-71013246b70b}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
